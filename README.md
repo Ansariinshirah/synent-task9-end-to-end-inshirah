@@ -42,7 +42,9 @@ Build a complete data science project, from raw data to a deployed application, 
 - app dashboard
 - House price predictor
 - BHK, Balconies, Bathroom,Location,Furnishing then Predict
+- Price vs Carpet area
 - Price Distribution
+- Median
 
 ## App Features
 
