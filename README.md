@@ -7,6 +7,13 @@
 
 Build a complete data science project, from raw data to a deployed application, that predicts house prices from user input.
 
+
+## Key Insights
+
+- The final Random Forest model explains about 79% of the variation in house prices (R2 around 0.79).
+- Carpet area and location are the main drivers of price, based on the exploratory charts.
+- Packaging the model with Joblib and a Streamlit interface turns the analysis into a tool anyone can use without coding.
+
 ## Dataset
 
 - **Name:** House Price Prediction dataset (residential listings from the Mumbai region, India)
@@ -28,6 +35,14 @@ Build a complete data science project, from raw data to a deployed application, 
 - R2 score on test data: 0.787 (the model explains about 79% of the variation in house prices)
 - Key insight: location and carpet area are the main drivers of price.
 - The app takes user input and returns an estimated price instantly.
+
+
+## Screenshots
+
+- app dashboard
+- House price predictor
+- BHK, Balconies, Bathroom,Location,Furnishing then Predict
+- Price Distribution
 
 ## App Features
 
